@@ -1,0 +1,79 @@
+@keyframes heroImageReveal {
+  0% {
+    transform: scale(1.06);
+    opacity: 0.72;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes fadeInPanel {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-image-reveal {
+  animation: heroImageReveal 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.floating-swatch-motion {
+  animation: subtleFloat 7s ease-in-out infinite;
+}
+
+.panel-fade-in {
+  animation: fadeInPanel 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.img-zoom-wrap img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.img-zoom-wrap:hover img {
+  transform: scale(1.045);
+}
+
+/* Guarantee AOS elements stay visible if AOS hasn't initialized or fails */
+html:not(.aos-initialized) [data-aos] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-image-reveal,
+  .floating-swatch-motion,
+  .panel-fade-in {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .img-zoom-wrap img {
+    transition: none !important;
+  }
+
+  .img-zoom-wrap:hover img {
+    transform: none !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

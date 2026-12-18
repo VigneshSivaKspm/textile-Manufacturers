@@ -1,0 +1,52 @@
+export const BRAND = {
+  name: 'LEO Textile Industries',
+  shortName: 'LEO',
+  tagline: 'Engineered for Quality. Woven for the World.',
+  logoUrl: '/logo.png',
+  officialLogoSource: 'https://www.legendaryone.in/logo.png',
+  utilityBar: {
+    left: 'Textile Manufacturing & Bulk Fabric Supply',
+    center: 'Domestic and International Markets',
+    email: 'sales@example.com',
+  },
+  contact: {
+    business: 'LEO Textile Industries',
+    location: 'Sample Textile Industrial Area, Tamil Nadu, India',
+    phone: '+91 XXXXX XXXXX',
+    email: 'sales@example.com',
+    hours: 'Monday–Saturday, 9:00 AM–6:00 PM',
+    placeholderNotice: 'All contact details are demonstration placeholders for presentation purposes.',
+  },
+  navLinks: [
+    { label: 'Home', href: '#home' },
+    { label: 'About', href: '#about' },
+    { label: 'Fabrics', href: '#fabrics' },
+    { label: 'Manufacturing', href: '#manufacturing' },
+    { label: 'Quality', href: '#quality' },
+    { label: 'Sustainability', href: '#sustainability' },
+    { label: 'Contact', href: '#contact' },
+  ],
+  primaryCta: {
+    label: 'Request a Fabric Quote',
+    href: '#contact',
+  },
+  palette: {
+    primary: '#202B45',
+    secondary: '#D8CCB8',
+    accent: '#B8734C',
+    darkBg: '#101722',
+    mainBg: '#F7F5F0',
+    secondaryBg: '#FFFFFF',
+    decorativeBg: '#E8E5DF',
+    primaryText: '#20252C',
+    secondaryText: '#626B75',
+    border: '#DBD6CD',
+  },
+  demoNotice:
+    'This is a fictional business demonstration website created for portfolio and client presentation purposes.',
+  developer: {
+    prefix: 'Crafted By',
+    name: 'Legendary One',
+    url: 'https://www.legendaryone.in/',
+  },
+}
